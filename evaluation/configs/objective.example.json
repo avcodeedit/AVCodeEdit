@@ -1,0 +1,44 @@
+{
+  "dover": {
+    "repo": "third_party/DOVER",
+    "config": "third_party/DOVER/dover.yml",
+    "config_sha256": "48f35676852ac7fd535338b0e0d45b833eabe8c6b4be9c6a7a4bfdf671f964fe",
+    "checkpoint": "checkpoints/dover/DOVER_plus_plus.pth",
+    "checkpoint_sha256": "7997cac660573daf54bd489cfc4d5d067ebd8bb32e68015e6ca155ae64972b9e"
+  },
+  "aesthetic": {
+    "checkpoint": "checkpoints/aesthetic/aesthetic_predictor_v2_5.pth",
+    "checkpoint_sha256": "a6caf256b3dc434273c98dcb12f6bf17c5d4fc647d8df11f038386923dd06220",
+    "encoder": "checkpoints/siglip_so400m_patch14_384"
+  },
+  "motion": {
+    "repo": "third_party/VBench",
+    "config": "third_party/VBench/vbench/third_party/amt/cfgs/AMT-S.yaml",
+    "config_sha256": "a77746791b1d02c839f40791fb82adb28c5058cf3735b2657a4a965a789ce0a8",
+    "checkpoint": "checkpoints/amt/amt-s.pth",
+    "checkpoint_sha256": "07e7e03405c213fe4405678db9b42d05671e48c56faf6a441b99bb0047d3cf77"
+  },
+  "dinov3": {
+    "config": "checkpoints/dinov3/config.json",
+    "checkpoint": "checkpoints/dinov3/model.safetensors",
+    "checkpoint_sha256": "1f9ed8a2378d65e24bb710ba522ac9fa7be4e036d7aefb4384ce022833926332"
+  },
+  "audiobox": {
+    "checkpoint": "checkpoints/audiobox/checkpoint.pt",
+    "checkpoint_sha256": "a4931a7a01c3e6733352e9d85371835f03bf9135f8b31e1583c23538811d4a32"
+  },
+  "utmos": {
+    "checkpoint": "checkpoints/utmos/fold0_s42_best_model.pth",
+    "checkpoint_sha256": "c8149d988e4bbf3f347e6966b5d769de347a5f8c59ffca1dc4bd4bf5b8585e57"
+  },
+  "syncreward": {
+    "repo": "third_party/SyncReward",
+    "checkpoint": "checkpoints/syncreward/syncreward-stage2",
+    "encoder": "checkpoints/pe_av_large"
+  },
+  "imagebind": {
+    "repo": "third_party/ImageBind",
+    "checkpoint": "checkpoints/imagebind/imagebind_huge.pth",
+    "checkpoint_sha256": "d6f6c22bedcc90708448d5d2fbb7b2db9c73f505dc89bd0b2e09b23af1b62157"
+  }
+}

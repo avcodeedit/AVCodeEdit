@@ -1,0 +1,3 @@
+utmosv2==1.3.0
+soundfile
+faster-whisper

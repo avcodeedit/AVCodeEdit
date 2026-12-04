@@ -1,0 +1,12 @@
+.env
+**/configs/objective.json
+*.pyc
+__pycache__/
+.pytest_cache/
+.venv/
+inputs/
+generated/
+results/
+checkpoints/
+third_party/
+*.log

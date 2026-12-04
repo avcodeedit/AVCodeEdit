@@ -1,0 +1,7 @@
+torch
+numpy
+PyYAML
+opencv-python
+scipy
+einops
+scenedetect>=0.6,<0.7
